@@ -1,4 +1,6 @@
 {
   "$schema": "https://context7.com/schema/context7.json",
+  "url": "https://context7.com/ta-lib/ta-lib.github.io",
+  "public_key": "pk_iPYTHpNZDKyiyKGwssxVq",
   "redirect": "/ta-lib/ta-lib"
 }
